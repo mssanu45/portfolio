@@ -44,7 +44,7 @@ const SITE_CONFIG = {
 // Easy placeholders for student names + links
 const STUDENTS = [
   {
-    name: "Student Name 1",
+    name: "Saniya Shaw",
     image: "",
     department: "ECE",
     year: "2nd Year",
