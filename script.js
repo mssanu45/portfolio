@@ -1,6 +1,4 @@
-/* ==========================================
-   EASY PLACEHOLDERS (EDIT THESE FIRST)
-   ========================================== */
+
 const SITE_CONFIG = {
   trainingInstitute: "Ardent Computech Pvt. Ltd.",
   trainerName: "SK SAHIL",
